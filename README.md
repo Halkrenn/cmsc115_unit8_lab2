@@ -25,16 +25,16 @@ Iteration 1: AI-generated implementation
 ## Iteration 2
 
 What changed:
--
+The new prompt asked for the largest value. The method started with the first element and compared each later element to it.
 
 What improved:
--
+The basic, all-negative, and single-value tests passed.
 
 What still failed and why:
--
+testEmptyArray threw ArrayIndexOutOfBoundsException because the method tried to read the first element of an empty array.
 
 Commit message:
--
+Iteration 2: largest value implementation
 
 ---
 
