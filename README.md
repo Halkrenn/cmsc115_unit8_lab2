@@ -4,7 +4,7 @@
 Brennan Gonnermann
 
 ## GitHub Repository Link
-Pending publication.
+https://github.com/Halkrenn/cmsc115_unit8_lab2
 
 ## Iteration 1
 
@@ -41,19 +41,19 @@ Iteration 2: largest value implementation
 ## Iteration 3
 
 Final behavior:
--
+For a nonempty array, the method returns its largest value. For an empty array, it returns Integer.MIN_VALUE.
 
 What was fixed:
--
+An early length check prevents an invalid index on an empty array. All four JUnit tests passed.
 
 What you learned:
--
+A prompt should specify both the intended operation and what to return for edge cases. The test suite verifies both.
 
 Commit message:
--
+Iteration 3: final version passing all tests
 
 ## Final Reflection
 
-- How did AI responses change across prompts?
-- How did testing affect your changes?
-- What did version control help you understand?
+- The first prompt named the method but left its purpose open. The next prompt specified the maximum, and the final prompt defined the empty-array result.
+- Testing showed why a single passing example was insufficient and exposed the need to check the array length before reading index zero.
+- Git separated the three implementations so each diff could be compared with the test result for that step.
