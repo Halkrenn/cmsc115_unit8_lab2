@@ -1,24 +1,24 @@
-# Reflection – AI Number Program Lab
+# Reflection - AI Number Program Lab
 
-##  Student Name:
-(Enter your name here)
+## Student Name
+Brennan Gonnermann
 
-##  GitHub Repository Link:
-(Insert your repository URL here)
+## GitHub Repository Link
+Pending publication.
 
 ## Iteration 1
 
 What the AI code does:
--
+The first prompt specified the signature but did not define the result. The generated method added all elements and returned the sum.
 
 Tests passed/failed:
--
+testSingleValue passed. testBasicArray, testNegativeNumbers, and testEmptyArray failed.
 
 What surprised you:
--
+The single-value test passed even though the method did the wrong operation. An array with several values made the difference clear.
 
 Commit message:
--
+Iteration 1: AI-generated implementation
 
 ---
 
@@ -51,8 +51,6 @@ What you learned:
 
 Commit message:
 -
-
----
 
 ## Final Reflection
 
